@@ -26,4 +26,4 @@ A modern **Tic Tac Toe game** built with **HTML, CSS, and JavaScript**. The game
 * **JavaScript (ES6)** – Game logic, event handling, and interactivity.
 * **Assets** – Custom sounds and logo.
 
----
+
